@@ -1,4 +1,4 @@
-# vnc_2026
+# Vila Nova de Cerveira 2026
 Fundamentos de GenIA
 
 
